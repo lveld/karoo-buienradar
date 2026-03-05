@@ -1,0 +1,12 @@
+# Kopieer dit bestand naar local.properties en vul je GitHub gegevens in.
+# De karoo-ext library staat op GitHub Packages en vereist authenticatie.
+#
+# Stappen:
+# 1. Ga naar https://github.com/settings/tokens
+# 2. Maak een "Classic" token aan met alleen de scope: read:packages
+# 3. Vul je GitHub gebruikersnaam en token hieronder in
+
+sdk.dir=/Users/JOUW_NAAM/Library/Android/sdk
+
+gpr.user=JOUW_GITHUB_GEBRUIKERSNAAM
+gpr.key=ghp_JOUW_GITHUB_TOKEN
