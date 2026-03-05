@@ -2,6 +2,26 @@
 
 Een extensie voor de Hammerhead Karoo 3 fietscomputer die regendata van Buienradar toont.
 
+## Installeren
+
+Download de nieuwste APK van de [releases pagina](https://github.com/lveld/karoo-buienradar/releases/latest) en installeer via ADB:
+
+```bash
+adb install buienradar.apk
+```
+
+Of verbind de Karoo via USB en gebruik het volledige pad:
+
+```bash
+~/Library/Android/sdk/platform-tools/adb install buienradar.apk
+```
+
+### Data fields toevoegen op de Karoo
+
+1. Instellingen → Profiel bewerken
+2. Kies een rijpagina → Data field toevoegen
+3. Zoek op "Regen" of "Buienradar"
+
 ## Data fields
 
 ### Regenradar
@@ -15,10 +35,10 @@ Staafdiagram met de regenintensiteit voor de komende 2 uur op jouw GPS-locatie.
 ### Regenkaart
 Actuele neerslagradar van Nederland als kaartje.
 
-- Statische kaart, elke 5 minuten vernieuwd
+- Elke 5 minuten vernieuwd
 - Werkt via WiFi en via Bluetooth companion app
 
-## Installeren
+## Zelf bouwen
 
 ### Vereisten
 - Android Studio
@@ -48,17 +68,6 @@ Actuele neerslagradar van Nederland als kaartje.
 4. Open het project in Android Studio en wacht op Gradle sync.
 
 5. Bouw de APK: **Build → Generate App Bundles or APKs → Generate APKs**
-
-6. Verbind de Karoo via USB en installeer:
-   ```bash
-   ~/Library/Android/sdk/platform-tools/adb install app/build/outputs/apk/debug/app-debug.apk
-   ```
-
-### Data fields toevoegen op de Karoo
-
-1. Instellingen → Profiel bewerken
-2. Kies een rijpagina → Data field toevoegen
-3. Zoek op "Regen" of "Buienradar"
 
 ## Data bronnen
 
