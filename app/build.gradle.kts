@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "nl.codingkaroo.buienradar"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "nl.codingkaroo.buienradar"

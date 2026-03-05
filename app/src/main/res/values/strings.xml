@@ -3,5 +3,7 @@
     <string name="app_name">Buienradar</string>
     <string name="extension_name">Buienradar</string>
     <string name="datatype_rain_forecast">Regenradar</string>
-    <string name="datatype_rain_forecast_desc">Toont de regenintensiteit voor de komende 2 uur op jouw locatie (Buienradar)</string>
+    <string name="datatype_rain_forecast_desc">Regenintensiteit komende 2 uur op jouw locatie</string>
+    <string name="datatype_radar_map">Regenkaart</string>
+    <string name="datatype_radar_map_desc">Actuele neerslagradar van Nederland</string>
 </resources>

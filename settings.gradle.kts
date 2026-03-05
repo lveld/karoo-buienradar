@@ -1,3 +1,5 @@
+import java.util.Properties
+
 pluginManagement {
     repositories {
         google {
@@ -12,17 +14,23 @@ pluginManagement {
     }
 }
 
+val localProps = Properties().apply {
+    val f = file("local.properties")
+    if (f.exists()) load(f.inputStream())
+}
+
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
         google()
         mavenCentral()
-        // karoo-ext via GitHub Packages (requires GitHub credentials)
         maven {
             url = uri("https://maven.pkg.github.com/hammerheadnav/karoo-ext")
             credentials {
-                username = providers.gradleProperty("gpr.user").getOrElse(System.getenv("USERNAME") ?: "")
-                password = providers.gradleProperty("gpr.key").getOrElse(System.getenv("TOKEN") ?: "")
+                username = localProps.getProperty("gpr.user")
+                    ?: providers.gradleProperty("gpr.user").getOrElse("")
+                password = localProps.getProperty("gpr.key")
+                    ?: providers.gradleProperty("gpr.key").getOrElse("")
             }
         }
     }

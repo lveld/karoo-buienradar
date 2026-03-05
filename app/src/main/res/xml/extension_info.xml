@@ -10,4 +10,10 @@
         description="@string/datatype_rain_forecast_desc"
         graphical="true"
         icon="@drawable/ic_rain" />
+    <DataType
+        typeId="radar-map"
+        displayName="@string/datatype_radar_map"
+        description="@string/datatype_radar_map_desc"
+        graphical="true"
+        icon="@drawable/ic_rain" />
 </ExtensionInfo>
