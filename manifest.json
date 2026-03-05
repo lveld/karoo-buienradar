@@ -1,0 +1,11 @@
+{
+  "label": "Buienradar",
+  "packageName": "nl.codingkaroo.buienradar",
+  "iconUrl": "https://github.com/lveld/karoo-buienradar/releases/latest/download/icon.png",
+  "latestApkUrl": "https://github.com/lveld/karoo-buienradar/releases/latest/download/buienradar.apk",
+  "latestVersion": "1.0",
+  "latestVersionCode": 1,
+  "developer": "lveld",
+  "description": "Toont de regenintensiteit voor de komende 2 uur op jouw GPS-locatie (staafdiagram) en een actuele neerslagradar van Nederland. Data van Buienradar.nl.",
+  "releaseNotes": "Eerste versie."
+}
